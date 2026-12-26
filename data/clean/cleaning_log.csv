@@ -1,0 +1,9 @@
+rule,rows_affected
+Duplicate rows removed,1
+Team labels standardised,6
+Status labels standardised,5
+Type labels standardised,4
+Confidence labels standardised,5
+Blank confidence set to Low (cautious),3
+Hours stored as text converted to numbers,7
+Day-first dates converted,8

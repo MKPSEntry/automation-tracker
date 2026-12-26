@@ -1,0 +1,235 @@
+month,id,improvement,team,type,status,confidence,hours_saved,adjusted_hours_saved,is_projected
+2026-03,IMP-001,Scheduled batch release of orders to the warehouse,Warehouse,Automation,Live,High,64.5,64.5,0
+2026-04,IMP-001,Scheduled batch release of orders to the warehouse,Warehouse,Automation,Live,High,64.5,64.5,0
+2026-05,IMP-001,Scheduled batch release of orders to the warehouse,Warehouse,Automation,Live,High,64.5,64.5,0
+2026-06,IMP-001,Scheduled batch release of orders to the warehouse,Warehouse,Automation,Live,High,64.5,64.5,0
+2026-07,IMP-001,Scheduled batch release of orders to the warehouse,Warehouse,Automation,Live,High,64.5,64.5,0
+2026-08,IMP-001,Scheduled batch release of orders to the warehouse,Warehouse,Automation,Live,High,64.5,64.5,0
+2026-09,IMP-001,Scheduled batch release of orders to the warehouse,Warehouse,Automation,Live,High,64.5,64.5,0
+2026-10,IMP-001,Scheduled batch release of orders to the warehouse,Warehouse,Automation,Live,High,64.5,64.5,0
+2026-11,IMP-001,Scheduled batch release of orders to the warehouse,Warehouse,Automation,Live,High,64.5,64.5,0
+2026-12,IMP-001,Scheduled batch release of orders to the warehouse,Warehouse,Automation,Live,High,64.5,64.5,0
+2027-01,IMP-001,Scheduled batch release of orders to the warehouse,Warehouse,Automation,Live,High,64.5,64.5,1
+2027-02,IMP-001,Scheduled batch release of orders to the warehouse,Warehouse,Automation,Live,High,64.5,64.5,1
+2027-03,IMP-001,Scheduled batch release of orders to the warehouse,Warehouse,Automation,Live,High,64.5,64.5,1
+2027-04,IMP-001,Scheduled batch release of orders to the warehouse,Warehouse,Automation,Live,High,64.5,64.5,1
+2027-05,IMP-001,Scheduled batch release of orders to the warehouse,Warehouse,Automation,Live,High,64.5,64.5,1
+2027-06,IMP-001,Scheduled batch release of orders to the warehouse,Warehouse,Automation,Live,High,64.5,64.5,1
+2026-06,IMP-002,Single-step pick and pack for small orders,Warehouse,Process improvement,Live,Medium,16.2,12.15,0
+2026-07,IMP-002,Single-step pick and pack for small orders,Warehouse,Process improvement,Live,Medium,16.2,12.15,0
+2026-08,IMP-002,Single-step pick and pack for small orders,Warehouse,Process improvement,Live,Medium,16.2,12.15,0
+2026-09,IMP-002,Single-step pick and pack for small orders,Warehouse,Process improvement,Live,Medium,16.2,12.15,0
+2026-10,IMP-002,Single-step pick and pack for small orders,Warehouse,Process improvement,Live,Medium,16.2,12.15,0
+2026-11,IMP-002,Single-step pick and pack for small orders,Warehouse,Process improvement,Live,Medium,16.2,12.15,0
+2026-12,IMP-002,Single-step pick and pack for small orders,Warehouse,Process improvement,Live,Medium,16.2,12.15,0
+2027-01,IMP-002,Single-step pick and pack for small orders,Warehouse,Process improvement,Live,Medium,16.2,12.15,1
+2027-02,IMP-002,Single-step pick and pack for small orders,Warehouse,Process improvement,Live,Medium,16.2,12.15,1
+2027-03,IMP-002,Single-step pick and pack for small orders,Warehouse,Process improvement,Live,Medium,16.2,12.15,1
+2027-04,IMP-002,Single-step pick and pack for small orders,Warehouse,Process improvement,Live,Medium,16.2,12.15,1
+2027-05,IMP-002,Single-step pick and pack for small orders,Warehouse,Process improvement,Live,Medium,16.2,12.15,1
+2027-06,IMP-002,Single-step pick and pack for small orders,Warehouse,Process improvement,Live,Medium,16.2,12.15,1
+2026-08,IMP-003,Suggested stock moves for replenishment,Warehouse,Automation,Live,Medium,12.0,9.0,0
+2026-09,IMP-003,Suggested stock moves for replenishment,Warehouse,Automation,Live,Medium,12.0,9.0,0
+2026-10,IMP-003,Suggested stock moves for replenishment,Warehouse,Automation,Live,Medium,12.0,9.0,0
+2026-11,IMP-003,Suggested stock moves for replenishment,Warehouse,Automation,Live,Medium,12.0,9.0,0
+2026-12,IMP-003,Suggested stock moves for replenishment,Warehouse,Automation,Live,Medium,12.0,9.0,0
+2027-01,IMP-003,Suggested stock moves for replenishment,Warehouse,Automation,Live,Medium,12.0,9.0,1
+2027-02,IMP-003,Suggested stock moves for replenishment,Warehouse,Automation,Live,Medium,12.0,9.0,1
+2027-03,IMP-003,Suggested stock moves for replenishment,Warehouse,Automation,Live,Medium,12.0,9.0,1
+2027-04,IMP-003,Suggested stock moves for replenishment,Warehouse,Automation,Live,Medium,12.0,9.0,1
+2027-05,IMP-003,Suggested stock moves for replenishment,Warehouse,Automation,Live,Medium,12.0,9.0,1
+2027-06,IMP-003,Suggested stock moves for replenishment,Warehouse,Automation,Live,Medium,12.0,9.0,1
+2027-02,IMP-004,Returns restock reminder email,Warehouse,Automation,In build,Low,7.0,3.5,1
+2027-03,IMP-004,Returns restock reminder email,Warehouse,Automation,In build,Low,7.0,3.5,1
+2027-04,IMP-004,Returns restock reminder email,Warehouse,Automation,In build,Low,7.0,3.5,1
+2027-05,IMP-004,Returns restock reminder email,Warehouse,Automation,In build,Low,7.0,3.5,1
+2027-06,IMP-004,Returns restock reminder email,Warehouse,Automation,In build,Low,7.0,3.5,1
+2026-11,IMP-005,Cycle count schedule by item class,Warehouse,Process improvement,Live,Low,8.0,4.0,0
+2026-12,IMP-005,Cycle count schedule by item class,Warehouse,Process improvement,Live,Low,8.0,4.0,0
+2027-01,IMP-005,Cycle count schedule by item class,Warehouse,Process improvement,Live,Low,8.0,4.0,1
+2027-02,IMP-005,Cycle count schedule by item class,Warehouse,Process improvement,Live,Low,8.0,4.0,1
+2027-03,IMP-005,Cycle count schedule by item class,Warehouse,Process improvement,Live,Low,8.0,4.0,1
+2027-04,IMP-005,Cycle count schedule by item class,Warehouse,Process improvement,Live,Low,8.0,4.0,1
+2027-05,IMP-005,Cycle count schedule by item class,Warehouse,Process improvement,Live,Low,8.0,4.0,1
+2027-06,IMP-005,Cycle count schedule by item class,Warehouse,Process improvement,Live,Low,8.0,4.0,1
+2027-04,IMP-006,Automatic print of packing documents,Warehouse,Automation,Planned,Low,28.7,14.35,1
+2027-05,IMP-006,Automatic print of packing documents,Warehouse,Automation,Planned,Low,28.7,14.35,1
+2027-06,IMP-006,Automatic print of packing documents,Warehouse,Automation,Planned,Low,28.7,14.35,1
+2026-02,IMP-007,Automatic order confirmation emails,Sales and Information,Automation,Live,High,60.0,60.0,0
+2026-03,IMP-007,Automatic order confirmation emails,Sales and Information,Automation,Live,High,60.0,60.0,0
+2026-04,IMP-007,Automatic order confirmation emails,Sales and Information,Automation,Live,High,60.0,60.0,0
+2026-05,IMP-007,Automatic order confirmation emails,Sales and Information,Automation,Live,High,60.0,60.0,0
+2026-06,IMP-007,Automatic order confirmation emails,Sales and Information,Automation,Live,High,60.0,60.0,0
+2026-07,IMP-007,Automatic order confirmation emails,Sales and Information,Automation,Live,High,60.0,60.0,0
+2026-08,IMP-007,Automatic order confirmation emails,Sales and Information,Automation,Live,High,60.0,60.0,0
+2026-09,IMP-007,Automatic order confirmation emails,Sales and Information,Automation,Live,High,60.0,60.0,0
+2026-10,IMP-007,Automatic order confirmation emails,Sales and Information,Automation,Live,High,60.0,60.0,0
+2026-11,IMP-007,Automatic order confirmation emails,Sales and Information,Automation,Live,High,60.0,60.0,0
+2026-12,IMP-007,Automatic order confirmation emails,Sales and Information,Automation,Live,High,60.0,60.0,0
+2027-01,IMP-007,Automatic order confirmation emails,Sales and Information,Automation,Live,High,60.0,60.0,1
+2027-02,IMP-007,Automatic order confirmation emails,Sales and Information,Automation,Live,High,60.0,60.0,1
+2027-03,IMP-007,Automatic order confirmation emails,Sales and Information,Automation,Live,High,60.0,60.0,1
+2027-04,IMP-007,Automatic order confirmation emails,Sales and Information,Automation,Live,High,60.0,60.0,1
+2027-05,IMP-007,Automatic order confirmation emails,Sales and Information,Automation,Live,High,60.0,60.0,1
+2027-06,IMP-007,Automatic order confirmation emails,Sales and Information,Automation,Live,High,60.0,60.0,1
+2026-07,IMP-008,Order cancellation notification,Sales and Information,Automation,Live,High,7.3,7.3,0
+2026-08,IMP-008,Order cancellation notification,Sales and Information,Automation,Live,High,7.3,7.3,0
+2026-09,IMP-008,Order cancellation notification,Sales and Information,Automation,Live,High,7.3,7.3,0
+2026-10,IMP-008,Order cancellation notification,Sales and Information,Automation,Live,High,7.3,7.3,0
+2026-11,IMP-008,Order cancellation notification,Sales and Information,Automation,Live,High,7.3,7.3,0
+2026-12,IMP-008,Order cancellation notification,Sales and Information,Automation,Live,High,7.3,7.3,0
+2027-01,IMP-008,Order cancellation notification,Sales and Information,Automation,Live,High,7.3,7.3,1
+2027-02,IMP-008,Order cancellation notification,Sales and Information,Automation,Live,High,7.3,7.3,1
+2027-03,IMP-008,Order cancellation notification,Sales and Information,Automation,Live,High,7.3,7.3,1
+2027-04,IMP-008,Order cancellation notification,Sales and Information,Automation,Live,High,7.3,7.3,1
+2027-05,IMP-008,Order cancellation notification,Sales and Information,Automation,Live,High,7.3,7.3,1
+2027-06,IMP-008,Order cancellation notification,Sales and Information,Automation,Live,High,7.3,7.3,1
+2026-10,IMP-009,Online ordering for selected trade customers,Sales and Information,Process improvement,Live,Medium,29.3,21.98,0
+2026-11,IMP-009,Online ordering for selected trade customers,Sales and Information,Process improvement,Live,Medium,29.3,21.98,0
+2026-12,IMP-009,Online ordering for selected trade customers,Sales and Information,Process improvement,Live,Medium,29.3,21.98,0
+2027-01,IMP-009,Online ordering for selected trade customers,Sales and Information,Process improvement,Live,Medium,29.3,21.98,1
+2027-02,IMP-009,Online ordering for selected trade customers,Sales and Information,Process improvement,Live,Medium,29.3,21.98,1
+2027-03,IMP-009,Online ordering for selected trade customers,Sales and Information,Process improvement,Live,Medium,29.3,21.98,1
+2027-04,IMP-009,Online ordering for selected trade customers,Sales and Information,Process improvement,Live,Medium,29.3,21.98,1
+2027-05,IMP-009,Online ordering for selected trade customers,Sales and Information,Process improvement,Live,Medium,29.3,21.98,1
+2027-06,IMP-009,Online ordering for selected trade customers,Sales and Information,Process improvement,Live,Medium,29.3,21.98,1
+2026-04,IMP-010,Standard quote-to-order template,Sales and Information,Process improvement,Live,Medium,15.0,11.25,0
+2026-05,IMP-010,Standard quote-to-order template,Sales and Information,Process improvement,Live,Medium,15.0,11.25,0
+2026-06,IMP-010,Standard quote-to-order template,Sales and Information,Process improvement,Live,Medium,15.0,11.25,0
+2026-07,IMP-010,Standard quote-to-order template,Sales and Information,Process improvement,Live,Medium,15.0,11.25,0
+2026-08,IMP-010,Standard quote-to-order template,Sales and Information,Process improvement,Live,Medium,15.0,11.25,0
+2026-09,IMP-010,Standard quote-to-order template,Sales and Information,Process improvement,Live,Medium,15.0,11.25,0
+2026-10,IMP-010,Standard quote-to-order template,Sales and Information,Process improvement,Live,Medium,15.0,11.25,0
+2026-11,IMP-010,Standard quote-to-order template,Sales and Information,Process improvement,Live,Medium,15.0,11.25,0
+2026-12,IMP-010,Standard quote-to-order template,Sales and Information,Process improvement,Live,Medium,15.0,11.25,0
+2027-01,IMP-010,Standard quote-to-order template,Sales and Information,Process improvement,Live,Medium,15.0,11.25,1
+2027-02,IMP-010,Standard quote-to-order template,Sales and Information,Process improvement,Live,Medium,15.0,11.25,1
+2027-03,IMP-010,Standard quote-to-order template,Sales and Information,Process improvement,Live,Medium,15.0,11.25,1
+2027-04,IMP-010,Standard quote-to-order template,Sales and Information,Process improvement,Live,Medium,15.0,11.25,1
+2027-05,IMP-010,Standard quote-to-order template,Sales and Information,Process improvement,Live,Medium,15.0,11.25,1
+2027-06,IMP-010,Standard quote-to-order template,Sales and Information,Process improvement,Live,Medium,15.0,11.25,1
+2027-03,IMP-011,Address check at order entry,Sales and Information,Automation,In build,Low,15.0,7.5,1
+2027-04,IMP-011,Address check at order entry,Sales and Information,Automation,In build,Low,15.0,7.5,1
+2027-05,IMP-011,Address check at order entry,Sales and Information,Automation,In build,Low,15.0,7.5,1
+2027-06,IMP-011,Address check at order entry,Sales and Information,Automation,In build,Low,15.0,7.5,1
+2027-05,IMP-012,Enquiry triage rules in the shared inbox,Sales and Information,Process improvement,Planned,Low,20.0,10.0,1
+2027-06,IMP-012,Enquiry triage rules in the shared inbox,Sales and Information,Process improvement,Planned,Low,20.0,10.0,1
+2026-12,IMP-013,Purchase order approval routing with absence cover,Buying and Merchandising,Automation,Live,Medium,21.7,16.27,0
+2027-01,IMP-013,Purchase order approval routing with absence cover,Buying and Merchandising,Automation,Live,Medium,21.7,16.27,1
+2027-02,IMP-013,Purchase order approval routing with absence cover,Buying and Merchandising,Automation,Live,Medium,21.7,16.27,1
+2027-03,IMP-013,Purchase order approval routing with absence cover,Buying and Merchandising,Automation,Live,Medium,21.7,16.27,1
+2027-04,IMP-013,Purchase order approval routing with absence cover,Buying and Merchandising,Automation,Live,Medium,21.7,16.27,1
+2027-05,IMP-013,Purchase order approval routing with absence cover,Buying and Merchandising,Automation,Live,Medium,21.7,16.27,1
+2027-06,IMP-013,Purchase order approval routing with absence cover,Buying and Merchandising,Automation,Live,Medium,21.7,16.27,1
+2026-12,IMP-014,Amend expected dates without re-approval,Buying and Merchandising,Process improvement,Live,Medium,12.0,9.0,0
+2027-01,IMP-014,Amend expected dates without re-approval,Buying and Merchandising,Process improvement,Live,Medium,12.0,9.0,1
+2027-02,IMP-014,Amend expected dates without re-approval,Buying and Merchandising,Process improvement,Live,Medium,12.0,9.0,1
+2027-03,IMP-014,Amend expected dates without re-approval,Buying and Merchandising,Process improvement,Live,Medium,12.0,9.0,1
+2027-04,IMP-014,Amend expected dates without re-approval,Buying and Merchandising,Process improvement,Live,Medium,12.0,9.0,1
+2027-05,IMP-014,Amend expected dates without re-approval,Buying and Merchandising,Process improvement,Live,Medium,12.0,9.0,1
+2027-06,IMP-014,Amend expected dates without re-approval,Buying and Merchandising,Process improvement,Live,Medium,12.0,9.0,1
+2027-02,IMP-015,Automatic status change for discontinued items,Buying and Merchandising,Automation,In build,Low,10.0,5.0,1
+2027-03,IMP-015,Automatic status change for discontinued items,Buying and Merchandising,Automation,In build,Low,10.0,5.0,1
+2027-04,IMP-015,Automatic status change for discontinued items,Buying and Merchandising,Automation,In build,Low,10.0,5.0,1
+2027-05,IMP-015,Automatic status change for discontinued items,Buying and Merchandising,Automation,In build,Low,10.0,5.0,1
+2027-06,IMP-015,Automatic status change for discontinued items,Buying and Merchandising,Automation,In build,Low,10.0,5.0,1
+2026-05,IMP-016,Supplier delivery chaser emails,Buying and Merchandising,Automation,Live,Low,15.0,7.5,0
+2026-06,IMP-016,Supplier delivery chaser emails,Buying and Merchandising,Automation,Live,Low,15.0,7.5,0
+2026-07,IMP-016,Supplier delivery chaser emails,Buying and Merchandising,Automation,Live,Low,15.0,7.5,0
+2026-08,IMP-016,Supplier delivery chaser emails,Buying and Merchandising,Automation,Live,Low,15.0,7.5,0
+2026-09,IMP-016,Supplier delivery chaser emails,Buying and Merchandising,Automation,Live,Low,15.0,7.5,0
+2026-10,IMP-016,Supplier delivery chaser emails,Buying and Merchandising,Automation,Live,Low,15.0,7.5,0
+2026-11,IMP-016,Supplier delivery chaser emails,Buying and Merchandising,Automation,Live,Low,15.0,7.5,0
+2026-12,IMP-016,Supplier delivery chaser emails,Buying and Merchandising,Automation,Live,Low,15.0,7.5,0
+2027-01,IMP-016,Supplier delivery chaser emails,Buying and Merchandising,Automation,Live,Low,15.0,7.5,1
+2027-02,IMP-016,Supplier delivery chaser emails,Buying and Merchandising,Automation,Live,Low,15.0,7.5,1
+2027-03,IMP-016,Supplier delivery chaser emails,Buying and Merchandising,Automation,Live,Low,15.0,7.5,1
+2027-04,IMP-016,Supplier delivery chaser emails,Buying and Merchandising,Automation,Live,Low,15.0,7.5,1
+2027-05,IMP-016,Supplier delivery chaser emails,Buying and Merchandising,Automation,Live,Low,15.0,7.5,1
+2027-06,IMP-016,Supplier delivery chaser emails,Buying and Merchandising,Automation,Live,Low,15.0,7.5,1
+2026-09,IMP-017,Self-service monthly sales report,Buying and Merchandising,Automation,Live,High,12.0,12.0,0
+2026-10,IMP-017,Self-service monthly sales report,Buying and Merchandising,Automation,Live,High,12.0,12.0,0
+2026-11,IMP-017,Self-service monthly sales report,Buying and Merchandising,Automation,Live,High,12.0,12.0,0
+2026-12,IMP-017,Self-service monthly sales report,Buying and Merchandising,Automation,Live,High,12.0,12.0,0
+2027-01,IMP-017,Self-service monthly sales report,Buying and Merchandising,Automation,Live,High,12.0,12.0,1
+2027-02,IMP-017,Self-service monthly sales report,Buying and Merchandising,Automation,Live,High,12.0,12.0,1
+2027-03,IMP-017,Self-service monthly sales report,Buying and Merchandising,Automation,Live,High,12.0,12.0,1
+2027-04,IMP-017,Self-service monthly sales report,Buying and Merchandising,Automation,Live,High,12.0,12.0,1
+2027-05,IMP-017,Self-service monthly sales report,Buying and Merchandising,Automation,Live,High,12.0,12.0,1
+2027-06,IMP-017,Self-service monthly sales report,Buying and Merchandising,Automation,Live,High,12.0,12.0,1
+2026-10,IMP-018,Chargeback handling workflow,Finance,Process improvement,Live,Medium,8.3,6.22,0
+2026-11,IMP-018,Chargeback handling workflow,Finance,Process improvement,Live,Medium,8.3,6.22,0
+2026-12,IMP-018,Chargeback handling workflow,Finance,Process improvement,Live,Medium,8.3,6.22,0
+2027-01,IMP-018,Chargeback handling workflow,Finance,Process improvement,Live,Medium,8.3,6.22,1
+2027-02,IMP-018,Chargeback handling workflow,Finance,Process improvement,Live,Medium,8.3,6.22,1
+2027-03,IMP-018,Chargeback handling workflow,Finance,Process improvement,Live,Medium,8.3,6.22,1
+2027-04,IMP-018,Chargeback handling workflow,Finance,Process improvement,Live,Medium,8.3,6.22,1
+2027-05,IMP-018,Chargeback handling workflow,Finance,Process improvement,Live,Medium,8.3,6.22,1
+2027-06,IMP-018,Chargeback handling workflow,Finance,Process improvement,Live,Medium,8.3,6.22,1
+2027-02,IMP-019,Approval for new suppliers and bank detail changes,Finance,Automation,In build,Medium,8.8,6.6,1
+2027-03,IMP-019,Approval for new suppliers and bank detail changes,Finance,Automation,In build,Medium,8.8,6.6,1
+2027-04,IMP-019,Approval for new suppliers and bank detail changes,Finance,Automation,In build,Medium,8.8,6.6,1
+2027-05,IMP-019,Approval for new suppliers and bank detail changes,Finance,Automation,In build,Medium,8.8,6.6,1
+2027-06,IMP-019,Approval for new suppliers and bank detail changes,Finance,Automation,In build,Medium,8.8,6.6,1
+2026-04,IMP-020,Bank reconciliation matching rules,Finance,Automation,Live,High,12.5,12.5,0
+2026-05,IMP-020,Bank reconciliation matching rules,Finance,Automation,Live,High,12.5,12.5,0
+2026-06,IMP-020,Bank reconciliation matching rules,Finance,Automation,Live,High,12.5,12.5,0
+2026-07,IMP-020,Bank reconciliation matching rules,Finance,Automation,Live,High,12.5,12.5,0
+2026-08,IMP-020,Bank reconciliation matching rules,Finance,Automation,Live,High,12.5,12.5,0
+2026-09,IMP-020,Bank reconciliation matching rules,Finance,Automation,Live,High,12.5,12.5,0
+2026-10,IMP-020,Bank reconciliation matching rules,Finance,Automation,Live,High,12.5,12.5,0
+2026-11,IMP-020,Bank reconciliation matching rules,Finance,Automation,Live,High,12.5,12.5,0
+2026-12,IMP-020,Bank reconciliation matching rules,Finance,Automation,Live,High,12.5,12.5,0
+2027-01,IMP-020,Bank reconciliation matching rules,Finance,Automation,Live,High,12.5,12.5,1
+2027-02,IMP-020,Bank reconciliation matching rules,Finance,Automation,Live,High,12.5,12.5,1
+2027-03,IMP-020,Bank reconciliation matching rules,Finance,Automation,Live,High,12.5,12.5,1
+2027-04,IMP-020,Bank reconciliation matching rules,Finance,Automation,Live,High,12.5,12.5,1
+2027-05,IMP-020,Bank reconciliation matching rules,Finance,Automation,Live,High,12.5,12.5,1
+2027-06,IMP-020,Bank reconciliation matching rules,Finance,Automation,Live,High,12.5,12.5,1
+2026-07,IMP-021,Month-end accrual template,Finance,Process improvement,Live,High,8.0,8.0,0
+2026-08,IMP-021,Month-end accrual template,Finance,Process improvement,Live,High,8.0,8.0,0
+2026-09,IMP-021,Month-end accrual template,Finance,Process improvement,Live,High,8.0,8.0,0
+2026-10,IMP-021,Month-end accrual template,Finance,Process improvement,Live,High,8.0,8.0,0
+2026-11,IMP-021,Month-end accrual template,Finance,Process improvement,Live,High,8.0,8.0,0
+2026-12,IMP-021,Month-end accrual template,Finance,Process improvement,Live,High,8.0,8.0,0
+2027-01,IMP-021,Month-end accrual template,Finance,Process improvement,Live,High,8.0,8.0,1
+2027-02,IMP-021,Month-end accrual template,Finance,Process improvement,Live,High,8.0,8.0,1
+2027-03,IMP-021,Month-end accrual template,Finance,Process improvement,Live,High,8.0,8.0,1
+2027-04,IMP-021,Month-end accrual template,Finance,Process improvement,Live,High,8.0,8.0,1
+2027-05,IMP-021,Month-end accrual template,Finance,Process improvement,Live,High,8.0,8.0,1
+2027-06,IMP-021,Month-end accrual template,Finance,Process improvement,Live,High,8.0,8.0,1
+2027-03,IMP-022,Payment run checklist,Finance,Process improvement,Planned,Low,6.0,3.0,1
+2027-04,IMP-022,Payment run checklist,Finance,Process improvement,Planned,Low,6.0,3.0,1
+2027-05,IMP-022,Payment run checklist,Finance,Process improvement,Planned,Low,6.0,3.0,1
+2027-06,IMP-022,Payment run checklist,Finance,Process improvement,Planned,Low,6.0,3.0,1
+2026-03,IMP-023,Weekly status report template,General Operations,Process improvement,Live,High,5.0,5.0,0
+2026-04,IMP-023,Weekly status report template,General Operations,Process improvement,Live,High,5.0,5.0,0
+2026-05,IMP-023,Weekly status report template,General Operations,Process improvement,Live,High,5.0,5.0,0
+2026-06,IMP-023,Weekly status report template,General Operations,Process improvement,Live,High,5.0,5.0,0
+2026-07,IMP-023,Weekly status report template,General Operations,Process improvement,Live,High,5.0,5.0,0
+2026-08,IMP-023,Weekly status report template,General Operations,Process improvement,Live,High,5.0,5.0,0
+2026-09,IMP-023,Weekly status report template,General Operations,Process improvement,Live,High,5.0,5.0,0
+2026-10,IMP-023,Weekly status report template,General Operations,Process improvement,Live,High,5.0,5.0,0
+2026-11,IMP-023,Weekly status report template,General Operations,Process improvement,Live,High,5.0,5.0,0
+2026-12,IMP-023,Weekly status report template,General Operations,Process improvement,Live,High,5.0,5.0,0
+2027-01,IMP-023,Weekly status report template,General Operations,Process improvement,Live,High,5.0,5.0,1
+2027-02,IMP-023,Weekly status report template,General Operations,Process improvement,Live,High,5.0,5.0,1
+2027-03,IMP-023,Weekly status report template,General Operations,Process improvement,Live,High,5.0,5.0,1
+2027-04,IMP-023,Weekly status report template,General Operations,Process improvement,Live,High,5.0,5.0,1
+2027-05,IMP-023,Weekly status report template,General Operations,Process improvement,Live,High,5.0,5.0,1
+2027-06,IMP-023,Weekly status report template,General Operations,Process improvement,Live,High,5.0,5.0,1
+2026-09,IMP-024,Change request intake form,General Operations,Process improvement,Live,Medium,9.0,6.75,0
+2026-10,IMP-024,Change request intake form,General Operations,Process improvement,Live,Medium,9.0,6.75,0
+2026-11,IMP-024,Change request intake form,General Operations,Process improvement,Live,Medium,9.0,6.75,0
+2026-12,IMP-024,Change request intake form,General Operations,Process improvement,Live,Medium,9.0,6.75,0
+2027-01,IMP-024,Change request intake form,General Operations,Process improvement,Live,Medium,9.0,6.75,1
+2027-02,IMP-024,Change request intake form,General Operations,Process improvement,Live,Medium,9.0,6.75,1
+2027-03,IMP-024,Change request intake form,General Operations,Process improvement,Live,Medium,9.0,6.75,1
+2027-04,IMP-024,Change request intake form,General Operations,Process improvement,Live,Medium,9.0,6.75,1
+2027-05,IMP-024,Change request intake form,General Operations,Process improvement,Live,Medium,9.0,6.75,1
+2027-06,IMP-024,Change request intake form,General Operations,Process improvement,Live,Medium,9.0,6.75,1
+2027-06,IMP-025,Training record updates from the learning platform,General Operations,Automation,Planned,Low,12.5,6.25,1
+2027-03,IMP-026,Meeting actions logged automatically,General Operations,Automation,In build,Low,4.0,2.0,1
+2027-04,IMP-026,Meeting actions logged automatically,General Operations,Automation,In build,Low,4.0,2.0,1
+2027-05,IMP-026,Meeting actions logged automatically,General Operations,Automation,In build,Low,4.0,2.0,1
+2027-06,IMP-026,Meeting actions logged automatically,General Operations,Automation,In build,Low,4.0,2.0,1

@@ -1,0 +1,27 @@
+id,improvement,team,type,status,launch_date,monthly_volume,minutes_saved_each,build_effort_hours,confidence,estimate_basis,hours_saved_per_month,confidence_weight,adjusted_hours_per_month,payback_months,first_saving_month
+IMP-001,Scheduled batch release of orders to the warehouse,Warehouse,Automation,Live,2026-02-09,4300,0.9,120,High,Orders per month x minutes saved per order,64.5,1.0,64.5,1.9,2026-03
+IMP-002,Single-step pick and pack for small orders,Warehouse,Process improvement,Live,2026-05-18,650,1.5,40,Medium,Small orders per month x minutes saved per order,16.2,0.75,12.15,2.5,2026-06
+IMP-003,Suggested stock moves for replenishment,Warehouse,Automation,Live,2026-07-06,120,6.0,60,Medium,Stock moves per month x minutes saved per move,12.0,0.75,9.0,5.0,2026-08
+IMP-004,Returns restock reminder email,Warehouse,Automation,In build,2027-01-18,140,3.0,25,Low,Returns per month x minutes saved per return,7.0,0.5,3.5,3.6,2027-02
+IMP-005,Cycle count schedule by item class,Warehouse,Process improvement,Live,2026-10-12,40,12.0,50,Low,Counts per month x minutes saved per count,8.0,0.5,4.0,6.2,2026-11
+IMP-006,Automatic print of packing documents,Warehouse,Automation,Planned,2027-03-01,4300,0.4,70,Low,Orders per month x minutes saved per order,28.7,0.5,14.35,2.4,2027-04
+IMP-007,Automatic order confirmation emails,Sales and Information,Automation,Live,2026-01-19,1800,2.0,35,High,Orders per month x minutes saved per order,60.0,1.0,60.0,0.6,2026-02
+IMP-008,Order cancellation notification,Sales and Information,Automation,Live,2026-06-22,110,4.0,30,High,Cancellations per month x minutes saved each,7.3,1.0,7.3,4.1,2026-07
+IMP-009,Online ordering for selected trade customers,Sales and Information,Process improvement,Live,2026-09-14,220,8.0,200,Medium,Orders per month x minutes saved per order,29.3,0.75,21.98,6.8,2026-10
+IMP-010,Standard quote-to-order template,Sales and Information,Process improvement,Live,2026-03-16,90,10.0,20,Medium,Quotes per month x minutes saved per quote,15.0,0.75,11.25,1.3,2026-04
+IMP-011,Address check at order entry,Sales and Information,Automation,In build,2027-02-01,300,3.0,45,Low,Corrected orders per month x minutes saved each,15.0,0.5,7.5,3.0,2027-03
+IMP-012,Enquiry triage rules in the shared inbox,Sales and Information,Process improvement,Planned,2027-04-12,800,1.5,30,Low,Enquiries per month x minutes saved per enquiry,20.0,0.5,10.0,1.5,2027-05
+IMP-013,Purchase order approval routing with absence cover,Buying and Merchandising,Automation,Live,2026-11-02,260,5.0,110,Medium,Purchase orders per month x minutes saved each,21.7,0.75,16.27,5.1,2026-12
+IMP-014,Amend expected dates without re-approval,Buying and Merchandising,Process improvement,Live,2026-11-16,180,4.0,55,Medium,Amendments per month x minutes saved each,12.0,0.75,9.0,4.6,2026-12
+IMP-015,Automatic status change for discontinued items,Buying and Merchandising,Automation,In build,2027-01-11,60,10.0,65,Low,Items per month x minutes saved per item,10.0,0.5,5.0,6.5,2027-02
+IMP-016,Supplier delivery chaser emails,Buying and Merchandising,Automation,Live,2026-04-27,150,6.0,40,Low,Chasers per month x minutes saved per chaser,15.0,0.5,7.5,2.7,2026-05
+IMP-017,Self-service monthly sales report,Buying and Merchandising,Automation,Live,2026-08-03,4,180.0,80,High,Reports per month x minutes saved per report,12.0,1.0,12.0,6.7,2026-09
+IMP-018,Chargeback handling workflow,Finance,Process improvement,Live,2026-09-28,25,20.0,45,Medium,Chargebacks per month x minutes saved each,8.3,0.75,6.22,5.4,2026-10
+IMP-019,Approval for new suppliers and bank detail changes,Finance,Automation,In build,2027-01-25,35,15.0,90,Medium,Changes per month x minutes saved each,8.8,0.75,6.6,10.2,2027-02
+IMP-020,Bank reconciliation matching rules,Finance,Automation,Live,2026-03-30,1500,0.5,60,High,Transactions per month x minutes saved each,12.5,1.0,12.5,4.8,2026-04
+IMP-021,Month-end accrual template,Finance,Process improvement,Live,2026-06-01,1,480.0,24,High,Month-ends x minutes saved per month-end,8.0,1.0,8.0,3.0,2026-07
+IMP-022,Payment run checklist,Finance,Process improvement,Planned,2027-02-15,4,90.0,12,Low,Payment runs per month x minutes saved per run,6.0,0.5,3.0,2.0,2027-03
+IMP-023,Weekly status report template,General Operations,Process improvement,Live,2026-02-23,4,75.0,10,High,Reports per month x minutes saved per report,5.0,1.0,5.0,2.0,2026-03
+IMP-024,Change request intake form,General Operations,Process improvement,Live,2026-08-17,12,45.0,20,Medium,Requests per month x minutes saved per request,9.0,0.75,6.75,2.2,2026-09
+IMP-025,Training record updates from the learning platform,General Operations,Automation,Planned,2027-05-10,150,5.0,85,Low,Records per month x minutes saved per record,12.5,0.5,6.25,6.8,2027-06
+IMP-026,Meeting actions logged automatically,General Operations,Automation,In build,2027-02-08,20,12.0,30,Low,Actions per month x minutes saved each,4.0,0.5,2.0,7.5,2027-03
